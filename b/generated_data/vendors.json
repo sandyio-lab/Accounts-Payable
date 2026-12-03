@@ -1,0 +1,50 @@
+[
+  {
+    "vendor_id": "V-01",
+    "vendor_name": "Asha Stationers",
+    "tax_id": "GSTIN-SYN-0001",
+    "bank_account_last4": "2481"
+  },
+  {
+    "vendor_id": "V-02",
+    "vendor_name": "Metro Office Supply",
+    "tax_id": "GSTIN-SYN-0002",
+    "bank_account_last4": "7310"
+  },
+  {
+    "vendor_id": "V-03",
+    "vendor_name": "Lotus Paper Traders",
+    "tax_id": "GSTIN-SYN-0003",
+    "bank_account_last4": "5092"
+  },
+  {
+    "vendor_id": "V-04",
+    "vendor_name": "Pioneer Business Goods",
+    "tax_id": "GSTIN-SYN-0004",
+    "bank_account_last4": "1843"
+  },
+  {
+    "vendor_id": "V-05",
+    "vendor_name": "Cedar Print House",
+    "tax_id": "GSTIN-SYN-0005",
+    "bank_account_last4": "6620"
+  },
+  {
+    "vendor_id": "V-06",
+    "vendor_name": "Bluebird Stationery",
+    "tax_id": "GSTIN-SYN-0006",
+    "bank_account_last4": "3907"
+  },
+  {
+    "vendor_id": "V-07",
+    "vendor_name": "Summit Office Mart",
+    "tax_id": "GSTIN-SYN-0007",
+    "bank_account_last4": "8215"
+  },
+  {
+    "vendor_id": "V-08",
+    "vendor_name": "Brightline Supplies",
+    "tax_id": "GSTIN-SYN-0008",
+    "bank_account_last4": "4168"
+  }
+]

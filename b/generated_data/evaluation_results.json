@@ -1,0 +1,43 @@
+{
+  "seed": 20261130,
+  "invoice_count": 200,
+  "category_counts": {
+    "bank_change": 6,
+    "clean": 140,
+    "duplicate": 15,
+    "price_mismatch": 12,
+    "quantity_mismatch": 12,
+    "total_error": 8,
+    "unknown_vendor": 7
+  },
+  "rules_engine": {
+    "true_positive": 60,
+    "false_positive": 1,
+    "true_negative": 139,
+    "false_negative": 0,
+    "precision": 0.9836,
+    "recall": 1.0,
+    "false_alarm_count": 1,
+    "false_alarm_rate": 0.0071
+  },
+  "plain_rules_baseline": {
+    "true_positive": 23,
+    "false_positive": 0,
+    "true_negative": 140,
+    "false_negative": 37,
+    "precision": 1.0,
+    "recall": 0.3833,
+    "false_alarm_count": 0,
+    "false_alarm_rate": 0.0
+  },
+  "reason_counts": {
+    "AMOUNT_OUTLIER": 1,
+    "BANK_ACCOUNT_CHANGED": 6,
+    "DUPLICATE_INVOICE": 15,
+    "INVOICE_TOTAL_MISMATCH": 8,
+    "PO_NOT_FOUND": 7,
+    "PRICE_MISMATCH": 12,
+    "QTY_MISMATCH": 12,
+    "UNKNOWN_VENDOR": 7
+  }
+}

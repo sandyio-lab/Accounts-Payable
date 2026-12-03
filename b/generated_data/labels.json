@@ -1,0 +1,1335 @@
+{
+  "seed": 20261130,
+  "invoice_count": 200,
+  "category_counts": {
+    "bank_change": 6,
+    "clean": 140,
+    "duplicate": 15,
+    "price_mismatch": 12,
+    "quantity_mismatch": 12,
+    "total_error": 8,
+    "unknown_vendor": 7
+  },
+  "invoices": [
+    {
+      "invoice_id": "INV-0001",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0002",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0003",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0004",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0005",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0006",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0007",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0008",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0009",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0010",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0011",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0012",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0013",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0014",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0015",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0016",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0017",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0018",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0019",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0020",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0021",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0022",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0023",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0024",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0025",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0026",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0027",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0028",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0029",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0030",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0031",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0032",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0033",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0034",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0035",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0036",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0037",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0038",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0039",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0040",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0041",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0042",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0043",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0044",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0045",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0046",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0047",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0048",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0049",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0050",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0051",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0052",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0053",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0054",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0055",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0056",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0057",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0058",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0059",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0060",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0061",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0062",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0063",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0064",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0065",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0066",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0067",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0068",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0069",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0070",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0071",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0072",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0073",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0074",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0075",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0076",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0077",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0078",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0079",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0080",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0081",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0082",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0083",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0084",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0085",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0086",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0087",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0088",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0089",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0090",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0091",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0092",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0093",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0094",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0095",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0096",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0097",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0098",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0099",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0100",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0101",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0102",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0103",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0104",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0105",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0106",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0107",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0108",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0109",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0110",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0111",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0112",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0113",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0114",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0115",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0116",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0117",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0118",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0119",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0120",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0121",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0122",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0123",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0124",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0125",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0126",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0127",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0128",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0129",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0130",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0131",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0132",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0133",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0134",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0135",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0136",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0137",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0138",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0139",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0140",
+      "label": "clean",
+      "needs_human": false,
+      "expected_issue_codes": []
+    },
+    {
+      "invoice_id": "INV-0141",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0142",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0143",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0144",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0145",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0146",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0147",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0148",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0149",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0150",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0151",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0152",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0153",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0154",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0155",
+      "label": "duplicate",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "DUPLICATE_INVOICE"
+      ]
+    },
+    {
+      "invoice_id": "INV-0156",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0157",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0158",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0159",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0160",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0161",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0162",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0163",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0164",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0165",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0166",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0167",
+      "label": "quantity_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "QTY_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0168",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0169",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0170",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0171",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0172",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0173",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0174",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0175",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0176",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0177",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0178",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0179",
+      "label": "price_mismatch",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0180",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0181",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0182",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0183",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0184",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0185",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0186",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0187",
+      "label": "total_error",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "INVOICE_TOTAL_MISMATCH"
+      ]
+    },
+    {
+      "invoice_id": "INV-0188",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0189",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0190",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0191",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0192",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0193",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0194",
+      "label": "unknown_vendor",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "UNKNOWN_VENDOR"
+      ]
+    },
+    {
+      "invoice_id": "INV-0195",
+      "label": "bank_change",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "invoice_id": "INV-0196",
+      "label": "bank_change",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "invoice_id": "INV-0197",
+      "label": "bank_change",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "invoice_id": "INV-0198",
+      "label": "bank_change",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "invoice_id": "INV-0199",
+      "label": "bank_change",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    },
+    {
+      "invoice_id": "INV-0200",
+      "label": "bank_change",
+      "needs_human": true,
+      "expected_issue_codes": [
+        "BANK_ACCOUNT_CHANGED"
+      ]
+    }
+  ]
+}

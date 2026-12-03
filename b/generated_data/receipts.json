@@ -1,0 +1,2672 @@
+[
+  {
+    "receipt_id": "RCPT-0001",
+    "po_number": "PO-0001",
+    "received_date": "2026-03-28",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 50
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 52
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0002",
+    "po_number": "PO-0002",
+    "received_date": "2026-04-14",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 29
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0003",
+    "po_number": "PO-0003",
+    "received_date": "2026-06-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 20
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 38
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0004",
+    "po_number": "PO-0004",
+    "received_date": "2026-09-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 41
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 17
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0005",
+    "po_number": "PO-0005",
+    "received_date": "2026-04-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 33
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 58
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0006",
+    "po_number": "PO-0006",
+    "received_date": "2026-06-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 31
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 16
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0007",
+    "po_number": "PO-0007",
+    "received_date": "2026-06-09",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 52
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 19
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0008",
+    "po_number": "PO-0008",
+    "received_date": "2026-08-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 43
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 24
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0009",
+    "po_number": "PO-0009",
+    "received_date": "2026-07-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 65
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 49
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0010",
+    "po_number": "PO-0010",
+    "received_date": "2026-07-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 13
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0011",
+    "po_number": "PO-0011",
+    "received_date": "2026-10-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 33
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 61
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0012",
+    "po_number": "PO-0012",
+    "received_date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 27
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 21
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0013",
+    "po_number": "PO-0013",
+    "received_date": "2026-06-25",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 17
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 8
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0014",
+    "po_number": "PO-0014",
+    "received_date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 69
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 26
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0015",
+    "po_number": "PO-0015",
+    "received_date": "2026-06-15",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 67
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 50
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0016",
+    "po_number": "PO-0016",
+    "received_date": "2026-04-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 74
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 44
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0017",
+    "po_number": "PO-0017",
+    "received_date": "2026-05-31",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 14
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 38
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0018",
+    "po_number": "PO-0018",
+    "received_date": "2026-09-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 39
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0019",
+    "po_number": "PO-0019",
+    "received_date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 42
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 11
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0020",
+    "po_number": "PO-0020",
+    "received_date": "2026-06-30",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 70
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 63
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0021",
+    "po_number": "PO-0021",
+    "received_date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 66
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 71
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0022",
+    "po_number": "PO-0022",
+    "received_date": "2026-10-31",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 59
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 18
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0023",
+    "po_number": "PO-0023",
+    "received_date": "2026-08-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 62
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 61
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0024",
+    "po_number": "PO-0024",
+    "received_date": "2026-08-11",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 62
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 8
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0025",
+    "po_number": "PO-0025",
+    "received_date": "2026-08-16",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 45
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 71
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0026",
+    "po_number": "PO-0026",
+    "received_date": "2026-04-14",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 69
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 53
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0027",
+    "po_number": "PO-0027",
+    "received_date": "2026-08-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 33
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 67
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0028",
+    "po_number": "PO-0028",
+    "received_date": "2026-06-09",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 12
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0029",
+    "po_number": "PO-0029",
+    "received_date": "2026-08-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 24
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 42
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0030",
+    "po_number": "PO-0030",
+    "received_date": "2026-06-04",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 35
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 34
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0031",
+    "po_number": "PO-0031",
+    "received_date": "2026-03-30",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 32
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 49
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0032",
+    "po_number": "PO-0032",
+    "received_date": "2026-11-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 66
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 33
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0033",
+    "po_number": "PO-0033",
+    "received_date": "2026-06-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 13
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0034",
+    "po_number": "PO-0034",
+    "received_date": "2026-06-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 63
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 68
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0035",
+    "po_number": "PO-0035",
+    "received_date": "2026-07-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 71
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 61
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0036",
+    "po_number": "PO-0036",
+    "received_date": "2026-09-15",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 12
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 39
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0037",
+    "po_number": "PO-0037",
+    "received_date": "2026-08-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 47
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 71
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0038",
+    "po_number": "PO-0038",
+    "received_date": "2026-10-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 31
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 48
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0039",
+    "po_number": "PO-0039",
+    "received_date": "2026-08-30",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 20
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 44
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0040",
+    "po_number": "PO-0040",
+    "received_date": "2026-05-23",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 33
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 75
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0041",
+    "po_number": "PO-0041",
+    "received_date": "2026-06-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 46
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 10
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0042",
+    "po_number": "PO-0042",
+    "received_date": "2026-10-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 22
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 13
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0043",
+    "po_number": "PO-0043",
+    "received_date": "2026-09-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 51
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 72
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0044",
+    "po_number": "PO-0044",
+    "received_date": "2026-07-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 8
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 45
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0045",
+    "po_number": "PO-0045",
+    "received_date": "2026-11-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 19
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 38
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0046",
+    "po_number": "PO-0046",
+    "received_date": "2026-08-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 9
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 56
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0047",
+    "po_number": "PO-0047",
+    "received_date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 73
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 29
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0048",
+    "po_number": "PO-0048",
+    "received_date": "2026-07-29",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 28
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 42
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0049",
+    "po_number": "PO-0049",
+    "received_date": "2026-07-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 32
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 36
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0050",
+    "po_number": "PO-0050",
+    "received_date": "2026-06-07",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 36
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 68
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0051",
+    "po_number": "PO-0051",
+    "received_date": "2026-05-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 25
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 24
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0052",
+    "po_number": "PO-0052",
+    "received_date": "2026-03-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 65
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 67
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0053",
+    "po_number": "PO-0053",
+    "received_date": "2026-05-28",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 19
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 66
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0054",
+    "po_number": "PO-0054",
+    "received_date": "2026-08-11",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 9
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 40
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0055",
+    "po_number": "PO-0055",
+    "received_date": "2026-07-21",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 44
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 27
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0056",
+    "po_number": "PO-0056",
+    "received_date": "2026-04-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 46
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 56
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0057",
+    "po_number": "PO-0057",
+    "received_date": "2026-11-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 69
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 51
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0058",
+    "po_number": "PO-0058",
+    "received_date": "2026-04-23",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 13
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 38
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0059",
+    "po_number": "PO-0059",
+    "received_date": "2026-03-07",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 62
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 31
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0060",
+    "po_number": "PO-0060",
+    "received_date": "2026-08-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 8
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0061",
+    "po_number": "PO-0061",
+    "received_date": "2026-03-11",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 22
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 75
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0062",
+    "po_number": "PO-0062",
+    "received_date": "2026-08-04",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 11
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 53
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0063",
+    "po_number": "PO-0063",
+    "received_date": "2026-04-20",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 16
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 24
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0064",
+    "po_number": "PO-0064",
+    "received_date": "2026-03-09",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 46
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 71
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0065",
+    "po_number": "PO-0065",
+    "received_date": "2026-09-20",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 29
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0066",
+    "po_number": "PO-0066",
+    "received_date": "2026-04-18",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 48
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 17
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0067",
+    "po_number": "PO-0067",
+    "received_date": "2026-03-31",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 56
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0068",
+    "po_number": "PO-0068",
+    "received_date": "2026-08-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 57
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 45
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0069",
+    "po_number": "PO-0069",
+    "received_date": "2026-04-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 50
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0070",
+    "po_number": "PO-0070",
+    "received_date": "2026-08-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 51
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 63
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0071",
+    "po_number": "PO-0071",
+    "received_date": "2026-08-29",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 49
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 62
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0072",
+    "po_number": "PO-0072",
+    "received_date": "2026-03-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 16
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 27
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0073",
+    "po_number": "PO-0073",
+    "received_date": "2026-06-29",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 43
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 74
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0074",
+    "po_number": "PO-0074",
+    "received_date": "2026-05-18",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 12
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0075",
+    "po_number": "PO-0075",
+    "received_date": "2026-09-30",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 40
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 21
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0076",
+    "po_number": "PO-0076",
+    "received_date": "2026-06-15",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 10
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 46
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0077",
+    "po_number": "PO-0077",
+    "received_date": "2026-07-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 8
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 56
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0078",
+    "po_number": "PO-0078",
+    "received_date": "2026-10-28",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 20
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 62
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0079",
+    "po_number": "PO-0079",
+    "received_date": "2026-06-04",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 57
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 69
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0080",
+    "po_number": "PO-0080",
+    "received_date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 75
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 9
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0081",
+    "po_number": "PO-0081",
+    "received_date": "2026-08-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 70
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0082",
+    "po_number": "PO-0082",
+    "received_date": "2026-03-28",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 73
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 67
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0083",
+    "po_number": "PO-0083",
+    "received_date": "2026-08-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 67
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 37
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0084",
+    "po_number": "PO-0084",
+    "received_date": "2026-06-25",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 50
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 35
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0085",
+    "po_number": "PO-0085",
+    "received_date": "2026-04-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 25
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 11
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0086",
+    "po_number": "PO-0086",
+    "received_date": "2026-07-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 61
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 32
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0087",
+    "po_number": "PO-0087",
+    "received_date": "2026-03-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 67
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 33
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0088",
+    "po_number": "PO-0088",
+    "received_date": "2026-09-04",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 20
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 9
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0089",
+    "po_number": "PO-0089",
+    "received_date": "2026-07-28",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 13
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 40
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0090",
+    "po_number": "PO-0090",
+    "received_date": "2026-07-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 73
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 39
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0091",
+    "po_number": "PO-0091",
+    "received_date": "2026-07-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 46
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 61
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0092",
+    "po_number": "PO-0092",
+    "received_date": "2026-04-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 55
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 33
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0093",
+    "po_number": "PO-0093",
+    "received_date": "2026-06-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 55
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 9
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0094",
+    "po_number": "PO-0094",
+    "received_date": "2026-09-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 40
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 36
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0095",
+    "po_number": "PO-0095",
+    "received_date": "2026-06-07",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 44
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 13
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0096",
+    "po_number": "PO-0096",
+    "received_date": "2026-07-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 70
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 13
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0097",
+    "po_number": "PO-0097",
+    "received_date": "2026-08-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 39
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 42
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0098",
+    "po_number": "PO-0098",
+    "received_date": "2026-09-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 56
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 9
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0099",
+    "po_number": "PO-0099",
+    "received_date": "2026-10-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 61
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 31
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0100",
+    "po_number": "PO-0100",
+    "received_date": "2026-05-18",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 57
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 41
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0101",
+    "po_number": "PO-0101",
+    "received_date": "2026-11-14",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 45
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 44
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0102",
+    "po_number": "PO-0102",
+    "received_date": "2026-03-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 31
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 53
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0103",
+    "po_number": "PO-0103",
+    "received_date": "2026-10-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 27
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 59
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0104",
+    "po_number": "PO-0104",
+    "received_date": "2026-07-19",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 62
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 36
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0105",
+    "po_number": "PO-0105",
+    "received_date": "2026-08-07",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 61
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 58
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0106",
+    "po_number": "PO-0106",
+    "received_date": "2026-11-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 56
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 31
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0107",
+    "po_number": "PO-0107",
+    "received_date": "2026-07-27",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 59
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 14
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0108",
+    "po_number": "PO-0108",
+    "received_date": "2026-05-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 25
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 72
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0109",
+    "po_number": "PO-0109",
+    "received_date": "2026-06-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 42
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 22
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0110",
+    "po_number": "PO-0110",
+    "received_date": "2026-08-27",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 22
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 68
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0111",
+    "po_number": "PO-0111",
+    "received_date": "2026-05-16",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 61
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0112",
+    "po_number": "PO-0112",
+    "received_date": "2026-10-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 53
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 70
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0113",
+    "po_number": "PO-0113",
+    "received_date": "2026-08-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 17
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 18
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0114",
+    "po_number": "PO-0114",
+    "received_date": "2026-04-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 44
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 20
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0115",
+    "po_number": "PO-0115",
+    "received_date": "2026-10-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 60
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0116",
+    "po_number": "PO-0116",
+    "received_date": "2026-05-20",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 71
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0117",
+    "po_number": "PO-0117",
+    "received_date": "2026-06-30",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 69
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 39
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0118",
+    "po_number": "PO-0118",
+    "received_date": "2026-06-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 10
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 70
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0119",
+    "po_number": "PO-0119",
+    "received_date": "2026-05-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 12
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 42
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0120",
+    "po_number": "PO-0120",
+    "received_date": "2026-11-16",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 14
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 45
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0121",
+    "po_number": "PO-0121",
+    "received_date": "2026-10-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 23
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 48
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0122",
+    "po_number": "PO-0122",
+    "received_date": "2026-06-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 55
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 59
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0123",
+    "po_number": "PO-0123",
+    "received_date": "2026-04-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 60
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 17
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0124",
+    "po_number": "PO-0124",
+    "received_date": "2026-10-04",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 33
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 63
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0125",
+    "po_number": "PO-0125",
+    "received_date": "2026-09-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 70
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 44
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0126",
+    "po_number": "PO-0126",
+    "received_date": "2026-05-16",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 70
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 33
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0127",
+    "po_number": "PO-0127",
+    "received_date": "2026-10-15",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 42
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 48
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0128",
+    "po_number": "PO-0128",
+    "received_date": "2026-03-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 40
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0129",
+    "po_number": "PO-0129",
+    "received_date": "2026-06-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 14
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 74
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0130",
+    "po_number": "PO-0130",
+    "received_date": "2026-04-25",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 19
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 48
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0131",
+    "po_number": "PO-0131",
+    "received_date": "2026-08-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 38
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 66
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0132",
+    "po_number": "PO-0132",
+    "received_date": "2026-05-10",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 73
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 8
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0133",
+    "po_number": "PO-0133",
+    "received_date": "2026-07-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 26
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 62
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0134",
+    "po_number": "PO-0134",
+    "received_date": "2026-04-07",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 72
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 11
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0135",
+    "po_number": "PO-0135",
+    "received_date": "2026-08-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 11
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 58
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0136",
+    "po_number": "PO-0136",
+    "received_date": "2026-04-09",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 16
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 64
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0137",
+    "po_number": "PO-0137",
+    "received_date": "2026-03-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 23
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 27
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0138",
+    "po_number": "PO-0138",
+    "received_date": "2026-04-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 74
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 20
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0139",
+    "po_number": "PO-0139",
+    "received_date": "2026-09-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 69
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 40
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0140",
+    "po_number": "PO-0140",
+    "received_date": "2026-08-17",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 31
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 44
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0156",
+    "po_number": "PO-0156",
+    "received_date": "2026-03-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 14
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 38
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0157",
+    "po_number": "PO-0157",
+    "received_date": "2026-04-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 44
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 17
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0158",
+    "po_number": "PO-0158",
+    "received_date": "2026-11-18",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 18
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 13
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0159",
+    "po_number": "PO-0159",
+    "received_date": "2026-08-13",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 56
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 35
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0160",
+    "po_number": "PO-0160",
+    "received_date": "2026-07-24",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 44
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 21
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0161",
+    "po_number": "PO-0161",
+    "received_date": "2026-04-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 38
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0162",
+    "po_number": "PO-0162",
+    "received_date": "2026-07-28",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 23
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 55
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0163",
+    "po_number": "PO-0163",
+    "received_date": "2026-04-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 32
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 42
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0164",
+    "po_number": "PO-0164",
+    "received_date": "2026-09-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 67
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 62
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0165",
+    "po_number": "PO-0165",
+    "received_date": "2026-08-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 14
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0166",
+    "po_number": "PO-0166",
+    "received_date": "2026-06-14",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 41
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 24
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0167",
+    "po_number": "PO-0167",
+    "received_date": "2026-07-11",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 22
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 56
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0168",
+    "po_number": "PO-0168",
+    "received_date": "2026-03-25",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 53
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 32
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0169",
+    "po_number": "PO-0169",
+    "received_date": "2026-10-11",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 28
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0170",
+    "po_number": "PO-0170",
+    "received_date": "2026-10-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 68
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 47
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0171",
+    "po_number": "PO-0171",
+    "received_date": "2026-03-15",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 26
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 10
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0172",
+    "po_number": "PO-0172",
+    "received_date": "2026-03-06",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 9
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 24
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0173",
+    "po_number": "PO-0173",
+    "received_date": "2026-03-27",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 34
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 13
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0174",
+    "po_number": "PO-0174",
+    "received_date": "2026-09-26",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 45
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 30
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0175",
+    "po_number": "PO-0175",
+    "received_date": "2026-05-18",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 32
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 56
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0176",
+    "po_number": "PO-0176",
+    "received_date": "2026-09-14",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 70
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 21
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0177",
+    "po_number": "PO-0177",
+    "received_date": "2026-09-18",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 58
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 29
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0178",
+    "po_number": "PO-0178",
+    "received_date": "2026-08-20",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 30
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 35
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0179",
+    "po_number": "PO-0179",
+    "received_date": "2026-03-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 38
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 16
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0180",
+    "po_number": "PO-0180",
+    "received_date": "2026-06-27",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 30
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 68
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0181",
+    "po_number": "PO-0181",
+    "received_date": "2026-06-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 47
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 22
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0182",
+    "po_number": "PO-0182",
+    "received_date": "2026-03-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 47
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 70
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0183",
+    "po_number": "PO-0183",
+    "received_date": "2026-04-27",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 22
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 62
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0184",
+    "po_number": "PO-0184",
+    "received_date": "2026-11-04",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 18
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 21
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0185",
+    "po_number": "PO-0185",
+    "received_date": "2026-11-22",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 75
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 44
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0186",
+    "po_number": "PO-0186",
+    "received_date": "2026-11-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 49
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 37
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0187",
+    "po_number": "PO-0187",
+    "received_date": "2026-04-12",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 73
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 75
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0195",
+    "po_number": "PO-0195",
+    "received_date": "2026-10-03",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 47
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 54
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0196",
+    "po_number": "PO-0196",
+    "received_date": "2026-05-08",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 46
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 24
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0197",
+    "po_number": "PO-0197",
+    "received_date": "2026-10-02",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 40
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 52
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0198",
+    "po_number": "PO-0198",
+    "received_date": "2026-05-19",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 37
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 25
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0199",
+    "po_number": "PO-0199",
+    "received_date": "2026-09-01",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 29
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 19
+      }
+    ]
+  },
+  {
+    "receipt_id": "RCPT-0200",
+    "po_number": "PO-0200",
+    "received_date": "2026-03-05",
+    "lines": [
+      {
+        "sku": "NB-100",
+        "qty_received": 40
+      },
+      {
+        "sku": "PN-050",
+        "qty_received": 38
+      }
+    ]
+  }
+]
