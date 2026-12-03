@@ -1,0 +1,72 @@
+{
+  "invoice": {
+    "invoice_id": "INV-1042",
+    "vendor_id": "V-07",
+    "vendor_name": "Asha Stationers",
+    "invoice_number": "AS-2231",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "currency": "INR",
+    "po_number": "PO-2201",
+    "lines": [
+      {"line_no": 1, "sku": "NB-100", "description": "Notebook", "qty": 100, "unit_price": 50.00, "line_total": 5000.00},
+      {"line_no": 2, "sku": "PN-050", "description": "Ball pen", "qty": 50, "unit_price": 10.00, "line_total": 500.00}
+    ],
+    "subtotal": 5500.00,
+    "tax_amount": 990.00,
+    "total": 6490.00,
+    "bank_account_last4": "1234",
+    "source_file": "inv_1042.pdf",
+    "received_at": "2026-11-30T09:15:02Z",
+    "extraction": {
+      "model": "gemini-flash",
+      "confidence": 0.94,
+      "warnings": []
+    }
+  },
+  "purchase_order": {
+    "po_number": "PO-2201",
+    "vendor_id": "V-07",
+    "order_date": "2026-11-10",
+    "currency": "INR",
+    "lines": [
+      {"line_no": 1, "sku": "NB-100", "description": "Notebook", "qty": 100, "unit_price": 50.00},
+      {"line_no": 2, "sku": "PN-050", "description": "Ball pen", "qty": 50, "unit_price": 10.00}
+    ]
+  },
+  "receipt": {
+    "receipt_id": "RCPT-3001",
+    "po_number": "PO-2201",
+    "received_date": "2026-11-18",
+    "lines": [
+      {"sku": "NB-100", "qty_received": 90},
+      {"sku": "PN-050", "qty_received": 50}
+    ]
+  },
+  "decision": {
+    "invoice_id": "INV-1042",
+    "status": "flagged",
+    "risk_score": 0.72,
+    "reasons": [
+      {
+        "code": "QTY_MISMATCH",
+        "severity": "high",
+        "detail": "NB-100: invoiced 100, received 90",
+        "evidence": {"sku": "NB-100", "invoiced_qty": 100, "ordered_qty": 100, "received_qty": 90}
+      }
+    ],
+    "needs_human": true,
+    "decided_by": "system",
+    "decided_at": "2026-11-30T09:15:09Z",
+    "reviewer": null,
+    "comment": null
+  },
+  "audit": [
+    {"entry_id": "AUD-000001", "invoice_id": "INV-1042", "timestamp": "2026-11-30T09:15:02Z", "step": "ingest", "outcome": "ok", "detail": "File received: inv_1042.pdf"},
+    {"entry_id": "AUD-000002", "invoice_id": "INV-1042", "timestamp": "2026-11-30T09:15:05Z", "step": "extract", "outcome": "ok", "detail": "Extracted 2 lines, confidence 0.94"},
+    {"entry_id": "AUD-000003", "invoice_id": "INV-1042", "timestamp": "2026-11-30T09:15:05Z", "step": "validate", "outcome": "ok", "detail": "Totals add up: 5500.00 + 990.00 = 6490.00"},
+    {"entry_id": "AUD-000004", "invoice_id": "INV-1042", "timestamp": "2026-11-30T09:15:07Z", "step": "match", "outcome": "fail", "detail": "NB-100: invoiced 100, received 90"},
+    {"entry_id": "AUD-000005", "invoice_id": "INV-1042", "timestamp": "2026-11-30T09:15:08Z", "step": "risk", "outcome": "ok", "detail": "No duplicate found; vendor and bank details known; risk score 0.72"},
+    {"entry_id": "AUD-000006", "invoice_id": "INV-1042", "timestamp": "2026-11-30T09:15:09Z", "step": "decide", "outcome": "warning", "detail": "Flagged for human review"}
+  ]
+}
