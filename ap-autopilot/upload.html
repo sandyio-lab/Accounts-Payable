@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Invoices — AP AutoPilot</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <strong>AP AutoPilot</strong>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="nav__btn" href="index.html">Queue</a>
+        <a class="nav__btn" href="metrics.html">Metrics</a>
+        <a class="nav__btn nav__btn--primary is-active" href="upload.html">Upload</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <section class="card">
+      <h1>Upload Invoices</h1>
+      <p class="muted">Drop files here or browse to submit invoices for processing.</p>
+
+      <div id="dropzone" class="dropzone" style="margin-top:16px; padding:28px; border:2px dashed var(--border, #cbd5e1); border-radius:8px; text-align:center;">
+        <p>Drag and drop invoice files here, or</p>
+        <input id="file-input" type="file" multiple hidden />
+        <button id="browse-btn" type="button" class="btn" style="margin-top:8px;">Browse Files</button>
+      </div>
+    </section>
+
+    <section id="upload-list" style="margin-top:20px; display:flex; flex-direction:column; gap:12px;"></section>
+  </main>
+
+  <script type="module" src="js/upload.js"></script>
+</body>
+</html>
