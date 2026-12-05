@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invoice Queue</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <strong>AP AutoPilot</strong>
+      <nav class="nav-links">
+        <a href="index.html" class="is-active">Queue</a>
+        <a href="metrics.html">Metrics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <div>
+        <h1 style="margin:0; font-size:1.5rem; letter-spacing:-0.02em;">Invoice Queue</h1>
+        <p style="margin:4px 0 0; color:var(--text-secondary); font-size:0.875rem;">
+          Spot flagged items, risk scores, and reasons in seconds
+        </p>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <input id="search-input" type="search" placeholder="Search invoice, vendor, PO..." class="input-control" />
+        <select id="status-filter" class="select-control">
+          <option value="all">All statuses</option>
+          <option value="processing">processing</option>
+          <option value="auto_approved">auto_approved</option>
+          <option value="flagged">flagged</option>
+          <option value="approved">approved</option>
+          <option value="rejected">rejected</option>
+          <option value="paid_simulated">paid_simulated</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="status-banner"></div>
+
+    <div class="card" style="overflow-x:auto;">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Invoice #</th>
+            <th>Vendor</th>
+            <th>Invoice Date</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Risk Score</th>
+            <th>Reasons</th>
+            <th>Time Received</th>
+          </tr>
+        </thead>
+        <tbody id="queue-tbody">
+          <tr><td colspan="8" style="color:var(--text-secondary);">Loading invoices...</td></tr>
+        </tbody>
+      </table>
+
+      <div class="pagination">
+        <span id="page-info" style="color:var(--text-secondary); font-size:0.875rem;"></span>
+        <div style="display:flex; gap:8px;">
+          <button id="prev-page" class="btn" type="button">Previous</button>
+          <button id="next-page" class="btn" type="button">Next</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="js/queue.js"></script>
+</body>
+</html>
