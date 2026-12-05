@@ -1,7 +1,7 @@
 const cfg = window.APP_CONFIG || {};
 
 // Change this single line to your deployed Render/Vercel backend URL when deploying
-export const API_BASE = (cfg.API_BASE ?? "http://127.0.0.1:8000").replace(/\/+$/, "");
+export const API_BASE = (cfg.API_BASE ?? "https://accounts-payable-autopilot.vercel.app").replace(/\/+$/, "");
 export const PAGE_SIZE = cfg.PAGE_SIZE ?? 10;
 export const POLL_INTERVAL_MS = cfg.POLL_INTERVAL_MS ?? 3000;
 export const REQUEST_TIMEOUT_MS = cfg.REQUEST_TIMEOUT_MS ?? 15000;
