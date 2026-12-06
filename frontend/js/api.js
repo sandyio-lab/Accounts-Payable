@@ -99,16 +99,28 @@ export async function getMetrics(signal) {
   const data = await request(ENDPOINTS.metrics, { signal });
   const byStatus = data?.by_status ?? {};
   const ev = data?.evaluation ?? {};
+  const system = ev.rules_engine ?? ev.system ?? {};
+  const baseline = ev.plain_rules_baseline ?? ev.baseline ?? {};
+  const perReason = Array.isArray(ev.per_reason)
+    ? ev.per_reason
+    : Array.isArray(ev.detection)
+      ? ev.detection
+      : Object.entries(ev.reason_counts ?? {}).map(([code, count]) => ({ code, count }));
+
   return {
     totals: {
       total_invoices: data?.total_invoices ?? 0,
       flagged: byStatus.flagged ?? 0
     },
-    false_alarm_rate: ev.false_alarm_rate ?? null,
-    timing_seconds: ev.timing_seconds ?? null,
-    system: ev.system ?? {},
-    baseline: ev.baseline ?? {},
-    per_reason: Array.isArray(ev.per_reason) ? ev.per_reason : []
+    benchmark_invoice_count: ev.invoice_count ?? ev.totals?.invoices ?? null,
+    false_alarm_rate: ev.false_alarm_rate ?? system.false_alarm_rate ?? null,
+    timing_seconds:
+      ev.timing_seconds ?? ev.timing?.system_seconds_per_invoice ?? null,
+    system,
+    baseline,
+    per_reason: perReason,
+    per_reason_has_rates:
+      Array.isArray(ev.per_reason) || Array.isArray(ev.detection)
   };
 }
 
