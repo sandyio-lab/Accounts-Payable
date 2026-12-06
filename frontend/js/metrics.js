@@ -2,7 +2,8 @@ import { getMetrics } from "./api.js";
 import { DEMO_MODE } from "./config.js";
 import { escapeHtml, formatPercent } from "./utils.js";
 
-const NA = "not run yet";
+const NA = "not available";
+const REASONS_NOT_AVAILABLE = "No reason-code results in the evaluation report.";
 
 function num(val, suffix = "") {
   if (val === null || val === undefined || val === "" || Number.isNaN(Number(val))) return NA;
@@ -26,6 +27,7 @@ function renderMetrics(data) {
   const summaryEl = document.getElementById("metrics-summary");
   const compEl = document.getElementById("comparison-metrics");
   const reasonsEl = document.getElementById("reason-metrics");
+  const reasonsTitleEl = document.getElementById("reason-metrics-title");
 
   const totals = data?.totals ?? {};
   const sys = data?.system ?? {};
@@ -35,41 +37,61 @@ function renderMetrics(data) {
   if (summaryEl) {
     summaryEl.innerHTML = `
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:16px;">
-        ${stat("Total Invoices", num(totals.total_invoices))}
-        ${stat("Flagged", num(totals.flagged))}
-        ${stat("False-Alarm Rate", pct(data?.false_alarm_rate))}
-        ${stat("Avg Processing Time", num(data?.timing_seconds, "s"))}
+        ${stat("Live Invoices", num(totals.total_invoices))}
+        ${stat("Live Flagged", num(totals.flagged))}
+        ${stat("Benchmark False-Alarm Rate", pct(data?.false_alarm_rate))}
+        ${stat("Processing Time", num(data?.timing_seconds, "s"))}
       </div>`;
   }
 
   if (compEl) {
+    const benchmarkNote = data?.benchmark_invoice_count == null
+      ? "Offline evaluation metrics, when available. Live queue totals are shown separately."
+      : `Offline evaluation on ${num(data.benchmark_invoice_count)} labeled invoices; live queue totals are shown separately.`;
     compEl.innerHTML = `
+      <p style="color:var(--text-secondary); font-size:0.8125rem; margin:0 0 10px;">
+        ${escapeHtml(benchmarkNote)}
+      </p>
       <table class="comparison-table">
         <thead><tr><th>Metric</th><th>System</th><th>Baseline</th></tr></thead>
         <tbody>
           <tr><td>Precision</td><td>${escapeHtml(pct(sys.precision))}</td><td>${escapeHtml(pct(base.precision))}</td></tr>
           <tr><td>Recall</td><td>${escapeHtml(pct(sys.recall))}</td><td>${escapeHtml(pct(base.recall))}</td></tr>
-          <tr><td>Minutes per Invoice</td><td>${escapeHtml(num(sys.minutes_per_invoice))}</td><td>${escapeHtml(num(base.manual_minutes_per_invoice))}</td></tr>
+          <tr><td>False-Alarm Rate</td><td>${escapeHtml(pct(sys.false_alarm_rate ?? data?.false_alarm_rate))}</td><td>${escapeHtml(pct(base.false_alarm_rate))}</td></tr>
         </tbody>
       </table>`;
   }
 
   if (reasonsEl) {
+    const hasRates = data?.per_reason_has_rates;
+    if (reasonsTitleEl) {
+      reasonsTitleEl.textContent = hasRates
+        ? "Precision & Recall by Reason Code"
+        : "Reason Occurrences in Benchmark";
+    }
     if (!perReason.length) {
-      reasonsEl.innerHTML = `<p style="color:var(--text-secondary); margin:0;">not run yet</p>`;
+      reasonsEl.innerHTML = `<p style="color:var(--text-secondary); margin:0;">${REASONS_NOT_AVAILABLE}</p>`;
       return;
     }
     reasonsEl.innerHTML = `
       <table class="comparison-table">
-        <thead><tr><th>Reason Code</th><th>Precision</th><th>Recall</th></tr></thead>
+        <thead>
+          <tr>
+            <th>Reason Code</th>
+            ${hasRates ? "<th>Precision</th><th>Recall</th>" : "<th>Occurrences</th>"}
+          </tr>
+        </thead>
         <tbody>
           ${perReason
             .map(
               (item) => `
             <tr>
               <td><span class="chip">${escapeHtml(item.code ?? NA)}</span></td>
-              <td>${escapeHtml(pct(item.precision))}</td>
-              <td>${escapeHtml(pct(item.recall))}</td>
+              ${
+                hasRates
+                  ? `<td>${escapeHtml(pct(item.precision))}</td><td>${escapeHtml(pct(item.recall))}</td>`
+                  : `<td>${escapeHtml(num(item.count))}</td>`
+              }
             </tr>`
             )
             .join("")}
