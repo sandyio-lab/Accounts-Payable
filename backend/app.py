@@ -32,7 +32,6 @@ from models import (
     UploadedFile,
     Vendor,
 )
-from storage import ObjectStorageError, store_invoice_file
 
 app = FastAPI(
     title="AP Automation API",
@@ -337,11 +336,16 @@ async def upload_invoice(
     if not file_bytes:
         raise _http_error(400, "EMPTY_FILE", "The uploaded file is empty.")
 
+    file_name = (file.filename or f"invoice{suffix}")[:255]
     file_hash = hashlib.sha256(file_bytes).hexdigest()
     existing = db.scalar(
         select(UploadedFile).where(UploadedFile.file_hash == file_hash)
     )
     if existing is not None:
+        if existing.file_data is None:
+            existing.file_data = file_bytes
+            existing.mime_type = mime_type
+            existing.file_name = file_name
         if existing.invoice.status == "unreadable":
             existing.invoice.status = "processing"
             _audit(
@@ -361,27 +365,28 @@ async def upload_invoice(
                 "duplicate_upload": True,
                 "retried": True,
             }
+        db.commit()
         return {
             "invoice_id": existing.invoice_id,
             "status": existing.invoice.status,
             "duplicate_upload": True,
         }
 
-    try:
-        source_uri = store_invoice_file(file_hash, suffix, file_bytes, mime_type)
-    except ObjectStorageError as error:
-        logger.exception("Invoice upload storage failed.")
-        raise _http_error(503, "STORAGE_UNAVAILABLE", str(error)) from error
-
     invoice_id = str(uuid4())
-    invoice = Invoice(id=invoice_id, status="processing", source_file_url=source_uri)
+    invoice = Invoice(
+        id=invoice_id,
+        status="processing",
+        source_file_url=file_name,
+    )
     db.add(invoice)
     db.flush()
     db.add(
         UploadedFile(
             invoice_id=invoice_id,
             file_hash=file_hash,
-            blob_url=source_uri,
+            file_data=file_bytes,
+            mime_type=mime_type,
+            file_name=file_name,
         )
     )
     _audit(db, invoice_id, "ingest", "ok", "Invoice file received.")
