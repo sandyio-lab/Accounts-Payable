@@ -8,6 +8,7 @@ from sqlalchemy import (
     DateTime,
     ForeignKey,
     JSON,
+    LargeBinary,
     Numeric,
     String,
     UniqueConstraint,
@@ -117,6 +118,9 @@ class UploadedFile(Base):
     )
     file_hash: Mapped[str] = mapped_column(String(64), nullable=False, unique=True)
     blob_url: Mapped[str | None] = mapped_column(String(2048))
+    file_data: Mapped[bytes | None] = mapped_column(LargeBinary)
+    mime_type: Mapped[str | None] = mapped_column(String(100))
+    file_name: Mapped[str | None] = mapped_column(String(255))
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now(), nullable=False
     )
