@@ -26,7 +26,7 @@ Reviewers can also explicitly add an extracted vendor name to the vendor master.
 
 ## Evaluation
 
-The offline evaluation uses **200 generated, labeled invoice cases**. On this dataset, the current rules engine reports:
+The repository includes an offline benchmark report based on **200 generated, labeled invoice cases**. These are separate from invoices uploaded to the live app. On this benchmark dataset, the current rules engine reports:
 
 | Evaluation metric | Rules engine | Plain-rules baseline |
 |---|---:|---:|
