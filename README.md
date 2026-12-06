@@ -22,7 +22,7 @@ Reviewers can also explicitly add an extracted vendor name to the vendor master.
 - **Application:** [AP AutoPilot](https://accounts-payable-autopilot-frontend.vercel.app)
 - **API health:** [Backend health check](https://accounts-payable-autopilot.vercel.app/api/health)
 - **API documentation:** [Interactive API docs](https://accounts-payable-autopilot.vercel.app/docs)
-- **Demo video:** _Add the public video URL here._
+- **Demo video:** [Demo Video](https://drive.google.com/file/d/1FwoMvKgCPJtbkgbh5zP9OF5WNOomD_yg/view?usp=sharing)
 
 ## Evaluation
 
