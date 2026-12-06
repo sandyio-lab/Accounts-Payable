@@ -156,3 +156,11 @@ export async function submitDecision(id, { action, reviewer, comment = "" }, sig
     signal
   });
 }
+
+export async function addInvoiceVendor(id, actor, signal) {
+  return request(`/api/invoices/${encodeURIComponent(id)}/vendor`, {
+    method: "POST",
+    body: { actor },
+    signal
+  });
+}
