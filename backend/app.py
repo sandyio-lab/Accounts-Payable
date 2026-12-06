@@ -67,6 +67,10 @@ class ReviewRequest(BaseModel):
     comment: str | None = Field(default=None, max_length=2000)
 
 
+class VendorAddRequest(BaseModel):
+    actor: str = Field(default="reviewer", max_length=128)
+
+
 def get_db() -> Generator[Session, None, None]:
     db = get_session_factory()()
     try:
@@ -475,6 +479,11 @@ def get_invoice(invoice_id: str, db: Session = Depends(get_db)) -> dict[str, obj
     return {
         "invoice": {
             **_serialize_invoice(invoice),
+            "vendor_name": (
+                invoice.vendor.name
+                if invoice.vendor
+                else extracted_fields.get("vendor_name")
+            ),
             "due_date": extracted_fields.get("due_date"),
             "po_number": extracted_fields.get("po_number"),
             "lines": extracted_fields.get("lines", []),
@@ -542,6 +551,84 @@ def get_invoice_audit(
         }
         for item in audit
     ]
+
+
+@app.post("/api/invoices/{invoice_id}/vendor", tags=["vendors"])
+def add_invoice_vendor(
+    invoice_id: str,
+    request: VendorAddRequest,
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    invoice = db.get(Invoice, invoice_id)
+    if invoice is None:
+        raise _http_error(404, "NOT_FOUND", "Invoice not found.")
+    if invoice.status != "flagged":
+        raise _http_error(
+            409,
+            "INVALID_STATE",
+            "A vendor can only be added from a flagged invoice.",
+        )
+
+    extracted_fields = invoice.extracted_fields or {}
+    vendor_name = str(extracted_fields.get("vendor_name") or "").strip()
+    if not vendor_name:
+        raise _http_error(
+            409,
+            "VENDOR_NAME_MISSING",
+            "The invoice has no extracted vendor name to add.",
+        )
+    if invoice.vendor_id:
+        vendor = db.get(Vendor, invoice.vendor_id)
+        if vendor is not None:
+            return {
+                "invoice_id": invoice.id,
+                "vendor_id": vendor.id,
+                "vendor_name": vendor.name,
+                "created": False,
+            }
+
+    vendor = db.scalar(
+        select(Vendor).where(func.lower(Vendor.name) == vendor_name.lower())
+    )
+    created = vendor is None
+    if vendor is None:
+        vendor = Vendor(name=vendor_name)
+        db.add(vendor)
+        db.flush()
+
+    invoice.vendor_id = vendor.id
+    detail = (
+        f"Vendor {vendor.name} added to the vendor master by {request.actor}. "
+        "The existing invoice decision was not changed."
+        if created
+        else (
+            f"Invoice linked to existing vendor {vendor.name} by {request.actor}. "
+            "The existing invoice decision was not changed."
+        )
+    )
+    audit_entry = AuditEntry(
+        invoice_id=invoice.id,
+        action="vendor_add",
+        result={"outcome": "ok"},
+        reason=detail,
+    )
+    db.add(audit_entry)
+    db.commit()
+    db.refresh(audit_entry)
+    return {
+        "invoice_id": invoice.id,
+        "vendor_id": vendor.id,
+        "vendor_name": vendor.name,
+        "created": created,
+        "audit": {
+            "entry_id": audit_entry.id,
+            "invoice_id": audit_entry.invoice_id,
+            "timestamp": audit_entry.created_at,
+            "step": audit_entry.action,
+            "outcome": (audit_entry.result or {}).get("outcome", "ok"),
+            "detail": audit_entry.reason,
+        },
+    }
 
 
 @app.post("/api/invoices/{invoice_id}/decision", tags=["invoices"])
