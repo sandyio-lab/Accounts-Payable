@@ -13,6 +13,7 @@ const invoiceId = new URLSearchParams(window.location.search).get("id");
 
 let pollTimer = null;
 let inflight = null;
+let currentCase = null;
 
 function showError(message) {
   const banner = document.getElementById("error-banner");
@@ -178,6 +179,7 @@ function renderThreeColumnComparison(invoice, po, receipt, reasons) {
 }
 
 function renderDetail(data) {
+  currentCase = data;
   const { invoice, purchase_order, receipt, decision } = data;
   const reasons = decision?.reasons ?? [];
 
@@ -200,6 +202,16 @@ function renderDetail(data) {
     pollTimer = setTimeout(loadCase, POLL_INTERVAL_MS);
   }
 }
+
+document.addEventListener("case:vendor-added", (event) => {
+  if (!currentCase) return;
+  const { vendor_id, vendor_name, audit } = event.detail;
+  currentCase.invoice.vendor_id = vendor_id;
+  currentCase.invoice.vendor_name = vendor_name;
+  if (audit) currentCase.audit.push(audit);
+  renderSummary(currentCase.invoice, currentCase.decision);
+  document.dispatchEvent(new CustomEvent("case:loaded", { detail: currentCase }));
+});
 
 async function loadCase() {
   if (!invoiceId && !DEMO_MODE) {
